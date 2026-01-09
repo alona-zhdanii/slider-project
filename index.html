@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Slider project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="card" aria-label="Game tabs">
+      <!-- Tabs -->
+      <nav class="tabs" role="tablist" aria-label="Tabs">
+        <a class="tab is-active" role="tab" aria-selected="true" href="#info" data-tab="info">
+          <img class="tab__icon" src="image/info-icon.png" alt="" />
+          <span class="tab__text">INFORMATION</span>
+        </a>
+
+        <a class="tab" role="tab" aria-selected="false" href="#ratings" data-tab="ratings">
+          <img class="tab__icon" src="image/vector.png" alt="" />
+          <span class="tab__text">RATINGS INFO</span>
+        </a>
+
+        <a class="tab" role="tab" aria-selected="false" href="#buy" data-tab="buy">
+          <img class="tab__icon" src="image/bag-icon.png" alt="" />
+          <span class="tab__text">WHERE TO BUY</span>
+        </a>
+
+        <span class="tabs__underline" aria-hidden="true"></span>
+      </nav>
+
+      <!-- Content -->
+      <div class="panel">
+        <!-- INFO -->
+        <section class="pane is-active" role="tabpanel" data-pane="info">
+          <div class="pane__grid">
+            <div class="poster">
+              <img src="image/image.png" alt="FarCry 6 cover" />
+              <div class="stars" aria-label="rating stars">
+                ★★★★☆
+              </div>
+            </div>
+
+            <div class="info">
+              <h2 class="title">FarCry 6</h2>
+              <p class="sub">First Released Oct 6, 2021</p>
+
+              <p class="desc">
+                Far Cry 6 is a 2021 action-adventure first-person shooter game developed by Ubisoft Toronto.
+                It is the sixth main installment in the Far Cry series and the successor Far Cry 5.
+              </p>
+
+              <div class="buyrow">
+                <div class="price">
+                  <div class="badge">20% OFF</div>
+                  <div class="value">$59.96</div>
+                </div>
+
+                <button class="btn" type="button">BUY IT NOW</button>
+              </div>
+            </div>
+
+            <div class="score" aria-label="score 8.7">
+              <div class="ring" data-score="8.7">
+                <svg viewBox="0 0 120 120" class="ring__svg" aria-hidden="true">
+                  <circle class="ring__bg" cx="60" cy="60" r="46"></circle>
+                  <circle class="ring__fg" cx="60" cy="60" r="46"></circle>
+                </svg>
+                <div class="ring__text">8.7</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- RATINGS -->
+        <section class="pane" role="tabpanel" data-pane="ratings">
+          <div class="pane__grid">
+            <div class="poster">
+              <img src="image/image.png" alt="FarCry 6 cover" />
+              <div class="stars">★★★★☆</div>
+            </div>
+
+            <div class="info">
+              <h2 class="title">Ratings</h2>
+              <p class="sub">Players & critics</p>
+
+              <p class="desc">
+                Example text for the second tab/slide. 
+              </p>
+
+              <div class="buyrow">
+                <div class="price">
+                  <div class="badge">METACRITIC</div>
+                  <div class="value">79/100</div>
+                </div>
+
+                <button class="btn" type="button">READ MORE</button>
+              </div>
+            </div>
+
+            <div class="score" aria-label="score 7.9">
+              <div class="ring" data-score="7.9">
+                <svg viewBox="0 0 120 120" class="ring__svg" aria-hidden="true">
+                  <circle class="ring__bg" cx="60" cy="60" r="46"></circle>
+                  <circle class="ring__fg" cx="60" cy="60" r="46"></circle>
+                </svg>
+                <div class="ring__text">7.9</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BUY -->
+        <section class="pane" role="tabpanel" data-pane="buy">
+          <div class="pane__grid">
+            <div class="poster">
+              <img src="image/image.png" alt="FarCry 6 cover" />
+              <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="info">
+              <h2 class="title">Where to buy</h2>
+              <p class="sub">Choose platform</p>
+
+              <p class="desc">
+                Example text for the third tab/slide. 
+              </p>
+
+              <div class="buyrow">
+                <div class="price">
+                  <div class="badge">FROM</div>
+                  <div class="value">$39.99</div>
+                </div>
+
+                <button class="btn" type="button">GO TO STORE</button>
+              </div>
+            </div>
+
+            <div class="score" aria-label="score 9.1">
+              <div class="ring" data-score="9.1">
+                <svg viewBox="0 0 120 120" class="ring__svg" aria-hidden="true">
+                  <circle class="ring__bg" cx="60" cy="60" r="46"></circle>
+                  <circle class="ring__fg" cx="60" cy="60" r="46"></circle>
+                </svg>
+                <div class="ring__text">9.1</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
